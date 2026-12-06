@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zokhrab // G-Mind Core — Бесплатные медицинские приложения</title>
+<style>
+  :root{--bg:#0b1120;--card:#1e293b;--txt:#f8fafc;--mut:#94a3b8;--pri:#14b8a6;--pril:rgba(20,184,166,.15);--brd:#334155;--acc:#3b82f6}
+  *{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  body{margin:0;background:var(--bg);color:var(--txt);line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:14px 0 24px;border-bottom:1px solid var(--brd);flex-wrap:wrap;gap:10px}
+  .logo{font-weight:800;font-size:1.2rem;color:var(--pri);letter-spacing:.3px}
+  .lbtn{background:var(--card);border:1px solid var(--brd);color:var(--txt);padding:6px 12px;border-radius:8px;cursor:pointer;font-weight:700}
+  .hero{text-align:center;padding:36px 12px 28px}
+  .hero h1{margin:0 0 12px;font-size:1.85rem;line-height:1.25}
+  .hero p{margin:0 auto;max-width:620px;color:var(--mut);font-size:1.02rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:24px}
+  .card{background:var(--card);border:1px solid var(--brd);border-radius:16px;padding:20px}
+  .badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:.75rem;font-weight:700;background:var(--pril);color:var(--pri);margin-bottom:10px}
+  .card h2{margin:0 0 8px;font-size:1.3rem}
+  .card ul{margin:10px 0 18px;padding-left:20px;color:var(--mut);font-size:.92rem}
+  .card li{margin-bottom:6px}
+  .btns{display:flex;flex-wrap:wrap;gap:8px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:10px;background:var(--pri);color:#042f2e;font-weight:800;text-decoration:none;font-size:.9rem;border:none;cursor:pointer}
+  .btn-o{background:transparent;border:1px solid var(--brd);color:var(--txt)}
+  .donate-box{margin-top:28px;background:linear-gradient(135deg,#134e4a 0%,#1e293b 100%);border:1px solid var(--pri);border-radius:16px;padding:22px}
+  .donate-box h3{margin:0 0 8px;font-size:1.25rem}
+  .don-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}
+  .don-item{background:rgba(15,23,42,.65);border:1px solid var(--brd);padding:12px;border-radius:12px;display:flex;flex-direction:column;gap:6px}
+  .don-lbl{font-size:.78rem;color:var(--mut);font-weight:700}
+  .don-val{font-family:monospace;font-size:.85rem;word-break:break-all;color:#5eead4}
+  .priv{margin-top:32px;background:var(--card);border:1px solid var(--brd);border-radius:16px;padding:22px}
+  .priv h2{margin-top:0;color:var(--pri);font-size:1.35rem}
+  .priv h3{margin:16px 0 6px;font-size:1.05rem}
+  .priv p,.priv li{color:var(--mut);font-size:.9rem}
+  footer{text-align:center;margin-top:36px;color:var(--mut);font-size:.82rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Zokhrab // G-Mind Core</div>
+    <div style="display:flex;gap:8px">
+      <a href="#privacy" class="lbtn" style="text-decoration:none" id="navPriv">Политика конфиденциальности</a>
+      <button type="button" class="lbtn" id="langBtn">EN</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1 id="hTitle">Честные приложения для здоровья и реабилитации</h1>
+    <p id="hSub">100% бесплатно, без рекламы, без скрытых подписок и сбора персональных данных. Все медицинские записи хранятся исключительно в памяти вашего устройства.</p>
+  </section>
+
+  <div class="grid">
+    <div class="card">
+      <span class="badge" id="b1">Здоровье всей семьи</span>
+      <h2>🩺 MedDiary Pro</h2>
+      <p id="d1" style="color:var(--mut);font-size:.92rem;margin:0">Умный офлайн-дневник самоконтроля артериального давления, пульса, сахара, температуры, веса и сатурации.</p>
+      <ul id="l1">
+        <li>ИИ-сканер экранов тонометров и глюкометров + голосовой ввод цифр</li>
+        <li>Трекер приёма лекарств с расчётом остатка таблеток</li>
+        <li>Экстренная карта 🆘 ICE и готовые отчёты в PDF и Excel для врача</li>
+        <li>Поддержка 4 языков: Русский, English, Azərbaycan, 中文</li>
+      </ul>
+      <div class="btns">
+        <a href="#" id="lnkMdStore" class="btn">📲 Скачать в RuStore</a>
+        <a href="#" id="lnkMdTg" class="btn btn-o">✈️ Скачать APK (Telegram)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="badge" id="b2">Нейрореабилитация</span>
+      <h2>🧠 НейроКонтакт</h2>
+      <p id="d2" style="color:var(--mut);font-size:.92rem;margin:0">Инструмент для восстановления речи, понимания слов и когнитивного скрининга после инсульта и травм.</p>
+      <ul id="l2">
+        <li>57 базовых карточек по 6 бытовым и медицинским темам</li>
+        <li>6 режимов упражнений и тестов + режим подбора пар</li>
+        <li>Чёткая русская озвучка с правильными ударениями офлайн</li>
+        <li>Создание личных карточек семьи с фото с камеры и из сети</li>
+      </ul>
+      <div class="btns">
+        <a href="#" id="lnkNkStore" class="btn">📲 Скачать в RuStore</a>
+        <a href="#" id="lnkNkTg" class="btn btn-o">✈️ Скачать APK (Telegram)</a>
+      </div>
+    </div>
+  </div>
+  <section class="donate-box" id="donate">
+    <h3 id="donTitle">☕ Поддержать развитие бесплатных проектов</h3>
+    <p id="donDesc" style="margin:0;font-size:.9rem;color:#cbd5e1">Оба приложения полностью бесплатны и создаются на энтузиазме. Если они помогли вам или вашим близким, вы можете поддержать выход новых обновлений:</p>
+    <div class="don-grid" id="donGrid"></div>
+  </section>
+
+  <section class="priv" id="privacy">
+    <h2 id="privTitle">Политика конфиденциальности (Privacy Policy)</h2>
+    <div id="privBody"></div>
+  </section>
+
+  <footer>
+    <div><strong>Zokhrab // G-Mind Core</strong> · MedDiary Pro &amp; НейроКонтакт</div>
+    <div style="margin-top:4px" id="footDisc">Приложения предназначены для личного самоконтроля и реабилитационных занятий и не заменяют консультацию врача.</div>
+  </footer>
+</div>
+
+<script>
+(function() {
+  var CONFIG = {
+    contactEmail: 'healthdevgemzokh@gmail.com',
+    telegramUrl: 'https://t.me',
+    mdStoreUrl: '#',
+    nkStoreUrl: '#',
+    donations: [
+      { label: '🇷🇺 СБП / Карта РФ / ЮMoney', value: 'Укажите номер карты или ссылку ЮMoney' },
+      { label: '💎 TON / Telegram Wallet', value: 'Укажите адрес TON-кошелька' },
+      { label: '💵 USDT (TRC20)', value: 'Укажите адрес USDT TRC20' }
+    ]
+  };
+
+  var I18N = {
+    ru: {
+      btn: 'EN',
+      navPriv: 'Политика конфиденциальности',
+      hTitle: 'Честные приложения для здоровья и реабилитации',
+      hSub: '100% бесплатно, без рекламы, без скрытых подписок и сбора персональных данных. Все медицинские записи хранятся исключительно в памяти вашего устройства.',
+      b1: 'Здоровье всей семьи',
+      d1: 'Умный офлайн-дневник самоконтроля артериального давления, пульса, сахара, температуры, веса и сатурации.',
+      l1: ['ИИ-сканер экранов тонометров и глюкометров + голосовой ввод цифр', 'Трекер приёма лекарств с расчётом остатка таблеток', 'Экстренная карта 🆘 ICE и готовые отчёты в PDF и Excel для врача', 'Поддержка 4 языков: Русский, English, Azərbaycan, 中文'],
+      b2: 'Нейрореабилитация',
+      d2: 'Инструмент для восстановления речи, понимания слов и когнитивного скрининга после инсульта и травм.',
+      l2: ['57 базовых карточек по 6 бытовым и медицинским темам', '6 режимов упражнений и тестов + режим подбора пар', 'Чёткая русская озвучка с правильными ударениями офлайн', 'Создание личных карточек семьи с фото с камеры и из сети'],
+      sBtn: '📲 Скачать в RuStore',
+      tBtn: '✈️ Скачать APK (Telegram)',
+      donTitle: '☕ Поддержать развитие бесплатных проектов',
+      donDesc: 'Оба приложения полностью бесплатны и создаются на энтузиазме. Если они помогли вам или вашим близким, вы можете поддержать выход новых обновлений:',
+      copyTxt: '📋 Скопировать',
+      copiedTxt: '✅ Скопировано!',
+      privTitle: 'Политика конфиденциальности (Privacy Policy)',
+      privHtml:
+        '<p><b>Дата вступления в силу:</b> 01.12.2026. Настоящая Политика распространяется на мобильные приложения <b>MedDiary Pro</b> (com.healthdevgemzokh.meddiarypro) и <b>НейроКонтакт</b> (ru.neurokontakt.app).</p>' +
+        '<h3>1. Сбор и хранение данных</h3><p>Разработчик <b>не собирает, не хранит и не передаёт</b> на внешние серверы персональные или медицинские данные пользователей. Все записи замеров, карты пациентов, фотографии и настройки хранятся исключительно локально в памяти вашего устройства (localStorage и IndexedDB).</p>' +
+        '<h3>2. Разрешения устройства (Камера, Микрофон, Файлы)</h3><ul>' +
+        '<li><b>Камера и Галерея:</b> используются исключительно по действию пользователя для съёмки или выбора фотографий экранов приборов (MedDiary Pro) и карточек занятий (НейроКонтакт).</li>' +
+        '<li><b>Микрофон:</b> используется в MedDiary Pro только при нажатии кнопки голосового ввода показателей через системный сервис распознавания речи Android.</li>' +
+        '<li><b>Хранилище:</b> используется только для сохранения отчётов (PDF, CSV) и резервных копий (JSON) по инициативе пользователя.</li></ul>' +
+        '<h3>3. Сторонние сервисы и ИИ</h3><p>В MedDiary Pro функция ИИ-распознавания фото активируется только при добровольном вводе пользователем собственного API-ключа Google Gemini. В этом случае сжатое изображение экрана прибора передаётся напрямую с устройства в Google Gemini API без участия серверов разработчика. В НейроКонтакт поиск изображений по запросу пользователя обращается к открытому API Wikipedia.</p>' +
+        '<h3>4. Отказ от медицинской ответственности</h3><p>Приложения предназначены исключительно для личного самоконтроля и реабилитационных занятий, не являются медицинскими изделиями, не ставят диагнозы и не заменяют консультацию квалифицированного врача.</p>' +
+        '<h3>5. Контакты разработчика</h3><p>По всем вопросам вы можете связаться с разработчиком: <b>' + CONFIG.contactEmail + '</b></p>',
+
+      footDisc: 'Приложения предназначены для личного самоконтроля и реабилитационных занятий и не заменяют консультацию врача.'
+    },
+    en: {
+      btn: 'RU',
+      navPriv: 'Privacy Policy',
+      hTitle: 'Honest Health & Neuro-Rehabilitation Apps',
+      hSub: '100% free, no ads, no subscriptions, and zero personal data collection. All health records stay strictly on your device.',
+      b1: 'Family Health Tracker',
+      d1: 'Smart offline self-monitoring diary for blood pressure, pulse, blood sugar, temperature, weight, and SpO2.',
+      l1: ['AI screen scanner for blood pressure monitors & glucometers + voice input', 'Medication tracker with pill stock calculation', 'Emergency 🆘 ICE card & ready-to-share PDF / Excel doctor reports', '4 languages supported: Russian, English, Azerbaijani, Chinese'],
+      b2: 'Neuro-Rehabilitation',
+      d2: 'Aphasia therapy and cognitive screening tool for speech and word comprehension recovery.',
+      l2: ['57 built-in visual cards across 6 everyday & medical categories', '6 exercise and screening modes including pair matching', 'Clear offline Russian text-to-speech with proper word stress', 'Create custom family cards with camera or web photos'],
+      sBtn: '📲 Get it on RuStore',
+      tBtn: '✈️ Download APK (Telegram)',
+      donTitle: '☕ Support Free Healthcare Tools',
+      donDesc: 'Both apps are completely free and built with care. If they helped you or your loved ones, you can support future updates:',
+      copyTxt: '📋 Copy',
+      copiedTxt: '✅ Copied!',
+      privTitle: 'Privacy Policy',
+      privHtml:
+        '<p><b>Effective Date:</b> December 1, 2026. This Privacy Policy applies to <b>MedDiary Pro</b> (com.healthdevgemzokh.meddiarypro) and <b>NeuroKontakt</b> (ru.neurokontakt.app).</p>' +
+        '<h3>1. Data Collection & Local Storage</h3><p>The developer <b>does not collect, store, or transmit</b> any personal or medical data to external servers. All health logs, patient profiles, photos, and settings are stored strictly locally on your device (localStorage & IndexedDB).</p>' +
+        '<h3>2. Device Permissions (Camera, Microphone, Storage)</h3><ul>' +
+        '<li><b>Camera & Gallery:</b> used solely when initiated by the user to capture or pick photos of medical device screens (MedDiary Pro) or therapy cards (NeuroKontakt).</li>' +
+        '<li><b>Microphone:</b> used in MedDiary Pro only when tapping the voice input button via Android system speech recognition.</li>' +
+        '<li><b>Storage:</b> used solely to export reports (PDF, CSV) and backups (JSON) requested by the user.</li></ul>' +
+        '<h3>3. Third-Party Services & AI</h3><p>In MedDiary Pro, AI screen scanning works only if the user voluntarily enters their own Google Gemini API key; compressed screen images are sent directly from the device to Google Gemini API without any intermediary server. In NeuroKontakt, optional image search queries the public Wikipedia API.</p>' +
+        '<h3>4. Medical Disclaimer</h3><p>These apps are intended solely for personal self-monitoring and educational/rehabilitation exercises. They are not medical devices, do not provide medical diagnoses, and do not replace professional medical advice.</p>' +
+        '<h3>5. Contact</h3><p>For any inquiries, contact the developer at: <b>' + CONFIG.contactEmail + '</b></p>',
+   footDisc: 'Apps are intended for personal self-monitoring and rehabilitation exercises and do not replace professional medical advice.'
+ }
+};
+  var curLang = 'ru';
+  function render() {
+    var t = I18N[curLang];
+    document.getElementById('langBtn').textContent = t.btn;
+    document.getElementById('navPriv').textContent = t.navPriv;
+    document.getElementById('hTitle').textContent = t.hTitle;
+    document.getElementById('hSub').textContent = t.hSub;
+    document.getElementById('b1').textContent = t.b1;
+    document.getElementById('d1').textContent = t.d1;
+    document.getElementById('l1').innerHTML = t.l1.map(function(x) { return '<li>' + x + '</li>'; }).join('');
+    document.getElementById('b2').textContent = t.b2;
+    document.getElementById('d2').textContent = t.d2;
+    document.getElementById('l2').innerHTML = t.l2.map(function(x) { return '<li>' + x + '</li>'; }).join('');
+    document.getElementById('lnkMdStore').textContent = t.sBtn;
+    document.getElementById('lnkMdStore').href = CONFIG.mdStoreUrl;
+    document.getElementById('lnkMdTg').textContent = t.tBtn;
+    document.getElementById('lnkMdTg').href = CONFIG.telegramUrl;
+    document.getElementById('lnkNkStore').textContent = t.sBtn;
+    document.getElementById('lnkNkStore').href = CONFIG.nkStoreUrl;
+    document.getElementById('lnkNkTg').textContent = t.tBtn;
+    document.getElementById('lnkNkTg').href = CONFIG.telegramUrl;
+    document.getElementById('donTitle').textContent = t.donTitle;
+    document.getElementById('donDesc').textContent = t.donDesc;
+    document.getElementById('privTitle').textContent = t.privTitle;
+    document.getElementById('privBody').innerHTML = t.privHtml;
+    document.getElementById('footDisc').textContent = t.footDisc;
+
+    var dg = document.getElementById('donGrid');
+    dg.innerHTML = '';
+
+    CONFIG.donations.forEach(function(item) {
+      var div = document.createElement('div');
+      div.className = 'don-item';
+
+      var lbl = document.createElement('div');
+      lbl.className = 'don-lbl';
+      lbl.textContent = item.label;
+
+      var val = document.createElement('div');
+      val.className = 'don-val';
+      val.textContent = item.value;
+
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn btn-o';
+      b.style.cssText = 'padding:6px 10px;font-size:.8rem;margin-top:auto';
+      b.textContent = t.copyTxt;
+      b.onclick = function() {
+        if (navigator.clipboard) navigator.clipboard.writeText(item.value);
+        b.textContent = t.copiedTxt;
+        setTimeout(function() { b.textContent = t.copyTxt; }, 1600);
+      };
+
+      div.appendChild(lbl);
+      div.appendChild(val);
+      div.appendChild(b);
+      dg.appendChild(div);
+    });
+  }
+
+  document.getElementById('langBtn').onclick = function() {
+    curLang = (curLang === 'ru') ? 'en' : 'ru';
+    render();
+  };
+  render();
+})();
+</script>
+</body>
+</html>
